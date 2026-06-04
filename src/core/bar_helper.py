@@ -804,8 +804,8 @@ class BarContextMenu:
         self._menu.aboutToHide.connect(self._on_menu_about_to_hide)
 
         # Bar info
-        bar_info = self._menu.addAction(f"Bar: {self._bar_name}")
-        bar_info.setEnabled(False)
+        # bar_info = self._menu.addAction(f"Bar: {self._bar_name}")
+        # bar_info.setEnabled(False)
 
         # Widgets menu
         widgets_menu = self._menu.addMenu("管理小部件")
